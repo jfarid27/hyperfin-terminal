@@ -43,7 +43,7 @@
   "devDependencies": {
     "@effect/language-service": "^0.77.0",
     "@types/figlet": "^1.7.0",
-    "@types/jsdom": "^27.0.0",
+    "@types/jsdom": "^30.0.0",
     "@types/node": "^25.9.5",
     "@types/ramda": "^0.31.1",
     "typescript": "^5.9.3"
